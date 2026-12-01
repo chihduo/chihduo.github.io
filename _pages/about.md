@@ -7,11 +7,11 @@ redirect_from:
   - /about.html
 ---
 
-I'm an Assistant Professor with the Department of Management Information Systems at National Chengchi University (NCCU) in Taiwan. Before my journey at NCCU, I was a postdoctoral researcher at Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau, and a visiting scholar at Uppsala University and Max Planck Institute for Software Systems. I earned my DPhil/PhD from the University of Oxford and completed my MSc and BSc at National Taiwan University.
+I'm an Assistant Professor in the Department of Management Information Systems at National Chengchi University (NCCU) in Taiwan. Before my journey at NCCU, I was a postdoctoral researcher at Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau, and a visiting scholar at Uppsala University and the Max Planck Institute for Software Systems. I earned my DPhil/PhD from the University of Oxford and completed my MSc and BSc at National Taiwan University.
 
 Research Interests 🤓
 -----
-My work involves employing statistical and logical methods to gain insights into how systems and software behave. Below are some areas I focus on:
+My work involves employing statistical and logical methods to gain insights into how complex systems behave. Below are some areas I focus on:
 
 - Verification and testing of software and AI systems
 - Model checking and automated generation of proofs and programs
@@ -46,7 +46,7 @@ Jan 2024 - [A paper](https://arxiv.org/abs/2401.02618) coauthored with Anthony L
 Supervised Students
 ----
 
-__Current__: Bing-Yi Fan, Dong Chen, Chih-Cheng Yang
+__Current__: Bing-Yi Fan, Dong Chen, Chih-Cheng Yang,  Kai-Jie Yang
 
 __Graduated__: Li-Jen Lin, Ming-I Huang, Yen-Pang Chen, Yi-Hua Chen, Ying-Ling Chiang, Tze-An Lin
 
@@ -69,9 +69,7 @@ Services 🤵🏻
 -----
 
 - Program committee: [ATVA'24](https://atva-conference.org/2024/organization/), [VMCAI'26](https://conf.researchr.org/home/VMCAI-2026), [LPAR'26](https://easychair.org/smart-program/LPAR-26/), [APLAS'26](https://conf.researchr.org/track/aplas-atva-2026/aplas-2026), [CAV'26](https://conferences.i-cav.org/2026/)
-- SRC/AE committee: [CAV'20](https://i-cav.org/2020/), [APLAS'23](https://conf.researchr.org/home/aplas-2023)
-- Conference reviewer: [ICALP'24](https://compose.ioc.ee/icalp2024/#icalp), [CAV'24](https://i-cav.org/2024/), [MFCS'25](https://mfcs2025.mimuw.edu.pl/), [AAAI'26](https://aaai.org/conference/aaai/aaai-26/), [OOPSLA'26](https://conf.researchr.org/track/splash-2026/oopsla-2026), [AAAI'27](https://aaai.org/conference/aaai/aaai-27/), [POPL'27](https://conf.researchr.org/home/POPL-2027)
-- Journal reviewer: [JAR](https://link.springer.com/journal/10817), [SR](https://www.nature.com/srep/), [IP&M](https://www.sciencedirect.com/journal/information-processing-and-management), [JoS](https://link.springer.com/journal/11227)
+- Conference reviewer: [ICALP'24](https://compose.ioc.ee/icalp2024/#icalp), [CAV'24](https://i-cav.org/2024/), [MFCS'25](https://mfcs2025.mimuw.edu.pl/), [AAAI'26](https://aaai.org/conference/aaai/aaai-26/), [OOPSLA'26](https://conf.researchr.org/track/splash-2026/oopsla-2026), [AAAI'27](https://aaai.org/conference/aaai/aaai-27/), [POPL'27](https://conf.researchr.org/home/POPL-2027), [OOPSLA'27](https://conf.researchr.org/track/splash-2027/splashoopsla2027)
 - Lecturer: [FLOLAC'23](https://flolac.iis.sinica.edu.tw/zh/2023/), [FLOLAC'25](https://flolac.iis.sinica.edu.tw/zh/2025/)
 
 Selected Teaching 👨🏻‍🏫
@@ -87,7 +85,7 @@ Selected Teaching 👨🏻‍🏫
 
 Hobby 😎
 ----
-I am a <a href="https://en.wikipedia.org/wiki/Dance_Dance_Revolution">Dance Dance Revolution</a> enthusiast. The software I use is <a href="https://www.stepmania.com/">Stepmania</a>, and the dance pad I use is <a href="https://www.maty-taneczne.pl/shop/ltek-ex-pro-x-the-handbar/">Dance mat LTEK EX PRO X</a>. I mostly dance to [Anime and K-pop songs](https://chihduo.github.io/stepmania-dashboard/#ranking) 🕺🕺
+I am a <a href="https://en.wikipedia.org/wiki/Dance_Dance_Revolution">Dance Dance Revolution</a> enthusiast. The software I use is <a href="https://en.wikipedia.org/wiki/StepMania">Stepmania</a>, and the dance pad I use is <a href="https://www.maty-taneczne.pl/shop/ltek-ex-pro-x-the-handbar/">Dance mat LTEK EX PRO X</a>. I mostly dance to [Anime and K-pop songs](https://chihduo.github.io/stepmania-dashboard/#ranking) 🕺🕺
 - [My play dashboard](https://chihduo.github.io/stepmania-dashboard/) ([source](https://github.com/chihduo/stepmania-dashboard))
 - [Dance practicing tool](https://chihduo.github.io/footnotes/) ([source](https://github.com/chihduo/footnotes))
 - [My fork of Stepmania](https://github.com/chihduo/stepmania) ([source](https://github.com/chihduo/stepmania))
