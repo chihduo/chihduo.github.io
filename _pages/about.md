@@ -72,6 +72,7 @@ Services 🤵🏻
 - Conference reviewer: [ICALP'24](https://compose.ioc.ee/icalp2024/#icalp), [CAV'24](https://i-cav.org/2024/), [MFCS'25](https://mfcs2025.mimuw.edu.pl/), [AAAI'26](https://aaai.org/conference/aaai/aaai-26/), [OOPSLA'26](https://conf.researchr.org/track/splash-2026/oopsla-2026), [AAAI'27](https://aaai.org/conference/aaai/aaai-27/), [POPL'27](https://conf.researchr.org/home/POPL-2027), [OOPSLA'27](https://conf.researchr.org/track/splash-2027/splashoopsla2027)
 - Lecturer: [FLOLAC'23](https://flolac.iis.sinica.edu.tw/zh/2023/), [FLOLAC'25](https://flolac.iis.sinica.edu.tw/zh/2025/)
 
+<!--
 Selected Teaching 👨🏻‍🏫
 -----
 - 2026 Fall: Introduction to Computer Science
@@ -82,7 +83,7 @@ Selected Teaching 👨🏻‍🏫
 - 2024 Spring: [Special Topics on AI Safety](https://newdoc.nccu.edu.tw/teaschm/1131/schmPrv.jsp-yy=113&smt=1&num=356014&gop=00&s=1.html)
 - 2023 Fall: [Process Mining](https://newdoc.nccu.edu.tw/teaschm/1121/schmPrv.jsp-yy=112&smt=1&num=356359&gop=00&s=1.html)
 - 2023 Spring: [Fairness and Explainability in Machine Learning](https://sites.google.com/view/aisd2023)
-
+-->
 Hobby 😎
 ----
 I am a <a href="https://en.wikipedia.org/wiki/Dance_Dance_Revolution">Dance Dance Revolution</a> enthusiast. The software I use is <a href="https://en.wikipedia.org/wiki/StepMania">Stepmania</a>, and the dance pad I use is <a href="https://www.maty-taneczne.pl/shop/ltek-ex-pro-x-the-handbar/">Dance mat LTEK EX PRO X</a>. I mostly dance to [Anime and K-pop songs](https://chihduo.github.io/stepmania-dashboard/#ranking) 🕺🕺
